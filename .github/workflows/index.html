@@ -1,0 +1,327 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>For Musoo ♡</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600&family=Lora:wght@400;500&display=swap" rel="stylesheet">
+  <!-- NEW: font for the Nepali poem -->
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Serif+Devanagari:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="locked">
+
+<!-- Audio file. ✏️ Put your song at music/our-song.mp3 -->
+<audio id="audio" src="music/our-song.mp3" preload="auto"></audio>
+<canvas id="confetti"></canvas>
+
+<!-- ===== SECTION 1: OPENING ===== -->
+<div id="opening">
+  <div class="particles" id="open-particles"></div>
+  <p class="open-line">For someone who means more to me than any words can explain...</p>
+  <div class="envelope" id="envelope">
+    <span class="env-back"></span><span class="env-card">♡</span>
+    <span class="env-front"></span><span class="env-flap"></span><span class="env-seal">♡</span>
+  </div>
+  <button id="open-btn" class="btn">Open your little surprise ♡</button>
+</div>
+
+<button id="mini-music" class="mini-music hidden" aria-label="Play or pause music">♫</button>
+
+<main id="site" class="hidden">
+
+<!-- ===== SECTION 2: BIRTHDAY ===== -->
+<section id="hero" class="sec hero">
+  <div class="particles" id="hero-particles"></div>
+  <p class="hero-a">Happy 17th Birthday,</p>
+  <h1 class="hero-b">Musoo ♡</h1>
+  <p class="hero-c">To the girl who became such a beautiful part of my small world.</p>
+  <button id="confetti-btn" class="btn ghost">Throw some confetti</button>
+  <span class="cue">⌄</span>
+</section>
+
+<!-- ===== SECTION 3: STORY OF US ===== -->
+<section id="story" class="sec cream">
+  <h2>The story of us</h2>
+  <div class="prose">
+    <p class="rv">Herata Sanu euta instragram bata bhayeko kurakani</p>
+    <p class="rv">I didn't know then how much those conversations would come to mean to me.</p>
+    <p class="rv">As we talked more, I started to realise how deeply we understand each other.</p>
+    <p class="rv">That understanding is one of the biggest reasons I fell in love with you.</p>
+    <p class="rv">In a very small time, you have become one of the most important parts of my life.</p>
+    <p class="rv">This feels so unreal damn 😭😭, and I'm so happy that I got to be part of ur life sanaaa.</p>
+  </div>
+</section>
+
+<!-- ===== SECTION 4: MEMORY GALLERY =====
+     ✏️ Put your photos in an "images" folder with these exact names.
+     Tap any photo to open it full screen. -->
+<section id="memories" class="sec blush">
+  <h2>Our memories</h2>
+  <p class="intro">Best pics for me</p>
+
+  <figure class="photo wide rv" data-lightbox>
+    <div class="frame"><span class="ph">📷 Add photo<br><small>images/holding-hands.jpg</small></span>
+      <img src="images/holding-hands.jpg" alt="Us holding hands"></div>
+    <figcaption>🫂Holding hands</figcaption>
+  </figure>
+
+  <div class="polaroids">
+    <figure class="photo polaroid rv" style="--tilt:-3deg" data-lightbox>
+      <div class="frame"><span class="ph">📷 Add photo<br><small>images/us-together-1.jpg</small></span>
+        <img src="images/us-together.jpg" alt="Us together"></div>
+      <figcaption>♾️My favourite</figcaption>
+    </figure>
+    <figure class="photo polaroid rv" style="--tilt:2.5deg" data-lightbox>
+      <div class="frame"><span class="ph">📷 Add photo<br><small>images/us-together-2.jpg</small></span>
+        <img src="images/us-together-2.jpg" alt="Us together"></div>
+      <figcaption>🫶 Cutie pukulii</figcaption>
+    </figure>
+    <figure class="photo polaroid rv" style="--tilt:2.5deg" data-lightbox>
+      <div class="frame"><span class="ph">📷 Add photo<br><small>images/us-together-3.jpg</small></span>
+        <img src="images/us-together-3.jpg" alt="Us together"></div>
+      <figcaption>👉👈 Chatpate Queen</figcaption>
+    </figure>
+  </div>
+
+  <figure class="photo sleeping rv" data-lightbox>
+    <div class="frame"><span class="ph">📷 Add photo<br><small>images/musoo-sleeping.jpg</small></span>
+      <img src="images/musoo-sleeping.jpg" alt="Musoo sleeping"></div>
+    <span class="zzz">z z z</span>
+    <figcaption>🥹 Fell more harder on this one</figcaption>
+  </figure>
+  <!-- ✏️ Want more photos? Copy any <figure> block above and change the filename. -->
+</section>
+
+<!-- ===== SECTION 5: THE NIGHT AT MAMAGHAR ===== -->
+<section id="night" class="sec night">
+  <div class="stars" id="stars"></div>
+  <div class="moon"></div>
+  <h2>The night at your mamaghar</h2>
+  <div class="prose">
+    <p class="rv">Baby remember those intial days when u were at your mamaghar, we talked for almost the entire night.</p>
+    <p class="rv">I don't remember it as just a long conversation. I remember it as a night that felt peaceful and close, as if everything else had gone quiet.</p>
+    <p class="rv">Sometimes a conversation becomes a memory you wish you could live again.</p>
+    <p class="rv">That night is one of those for me. I hold it very close to my heart.</p>
+  </div>
+</section>
+<!-- ===== SECTION 6: I SAID I WOULDN'T COME ===== -->
+<section id="come" class="sec blush">
+  <h2>"I said I wouldn't come..."</h2>
+  <div class="prose tap-story" id="come-story">
+    <p class="tl show">Sanu,remember one day i became so angry with u with that kiss incident.</p>
+    <p class="tl show">The next day I told myself I won't come to see you.</p>
+    <p class="tl">But somehow, when it comes to you, my ignorance factor suddenly tends to zero 😭</p>
+    <p class="tl">So I came ,i was near the peepal tree. Just to see ur glimpse.</p>
+    <p class="tl">That day means a lot to me and is very close to me.</p>
+  </div>
+  <button id="come-btn" class="btn">And then...</button>
+  <!-- ✏️ Optional photo from that day: add <img src="images/the-day-i-came.jpg"> inside a figure -->
+</section>
+
+<!-- ===== SECTION 7: THE DAY I CRIED ===== -->
+<section id="cried" class="sec dusk">
+  <h2>The day I cried</h2>
+  <div class="prose">
+    <p class="rv">There was a day I thought we might have to stay apart for two or three years.</p>
+    <p class="rv">I became very emotional, and I cried. Even the thought of being away from you hurt me so much.</p>
+  </div>
+  <button id="cry-btn" class="btn ghost">But then...</button>
+  <div id="cry-part2" class="prose part2">
+    <p>You called me even after that, and made me realise how much you care of me.</p>
+    <p>I was so happy that day. I felt sad,emotional and little happy all at once, and I still remember that moment.</p>
+    <p>I'm not telling you this to make you feel guilty. I'm telling you because that day showed me how much you mean to me, and with what intensity i started to fall for u 😭😭</p>
+  </div>
+</section>
+
+<!-- ===== SECTION 8: TEN CARDS ===== -->
+<section id="reasons" class="sec cream">
+  <h2>10 things that make me fall for you</h2>
+  <p class="intro">Tap each one.</p>
+  <div class="cards" id="cards"></div>
+</section>
+
+<!-- ===== SECTION 9: LETTER =====
+     ✏️ Edit the letter text below. Replace [Your Name] at the bottom. -->
+<section id="letter" class="sec paper">
+  <h2>To my favourite person ❤️ </h2>
+  <button id="letter-btn" class="btn">Don't click here hai feri maya badlaa🫣🫣</button>
+  <div class="letter-wrap" id="letter-wrap">
+    <article class="letter">
+  <p>Dear Asmuu,</p>
+
+  <p>Happy Birthday, mutuu 🥹❤️</p>
+
+  <p>First of all, I wish you the happiest birthday ,sanuu. I wish I could put into words how special you are to me, but sometimes even the most beautiful words don't feel enough to describe what you mean to my heart.</p>
+
+  <p>You know what I love most about you? Your heart. The way you love me so genuinely, without needing a reason, without expecting me to be perfect, and without making me feel like I have to be someone else to deserve your love. Your heart is genuinely one of the purest things I've ever seen yrr.</p>
+
+  <p>Your little actions, your efforts, the risks you've taken for us even after all that, and the way you've stood by me even when things haven't been easy make me fall for you a little harder every single time,Kasari k😭. Maybe I don't always express it properly, but trust me, I notice everything. Even the smallest things of urs mean so much to me than you probably could even imagine.</p>
+
+  <p>Thaxa tyo din when u holded me from back in scooter my god ,kailai birsina sakdina tyo din taa.I felt so so romantic ani special ni tyo din i can't even express yrr.Ur hugs and kisses I am missing everything.Kaas tyo moments feri awosss k😭😭.</p>
+  <p>Ani next thing,I want to see you happy, confident, successful and proud of yourself. Even on the days when you doubt yourself(espcially tmro exams haruma), I hope you remember that there's someone who believes in you and care you so much.</p>
+
+  <p>Ani please, never think that you have to be perfect for me. I love your angrier side, your little moods, your smile, your imperfections(tara tmi perfect xau hai btw🙈🙈), your way of expressing love and all those little things that make you YOU,(this one i shall learn from u actually 🤭🤭).</p>
+
+  <p>If there's one thing I wanted to wish for you on your birthday,It's that I wish ki tmro jindagi ma aune sabai dukhaa, kathinn paristhiti haru sabai metiyoss ani tmlai lagne sabai paap malai lagoss.Mero ayuu pani tmlai nai lagoss.I wish to god that u always keep on smiling ani your happiness shall rise exponentially every single day❤️❤️.</p>
+
+  <p>Sanuu,I don't know what is written for tomorrow, but I do know that I feel incredibly lucky to have you in my life. Thank you for loving me, for choosing me, and making me feel so loved and being a light in my life mayaa🥹❤️.</p>
+
+  <p>Happy Birthday once again, Mayaaa. I hope you never stop smiling that beautiful smile. And whenever you look back at this letter, I hope you remember just how precious you are to me.</p>
+
+  <p>I love youuu so so much, kanxuu. More than these wordss could explain 🥹❤️</p>
+
+  <p class="sign">Forever your biggest supporter,<br> Yours Syanuu 💗</p>
+</article>
+  </div>
+</section>
+
+<!-- ===== NEW SECTION: A FEW WORDS FROM MY HEART (your Nepali poem) =====
+     The poem is split into three pairs of lines only for spacing.
+     The words and their order are exactly as you wrote them. -->
+<section id="poem" class="sec poem-sec">
+  <h2>A Few Words From My Heart</h2>
+  <div class="poem-sheet rv">
+    <span class="poem-seal">♡</span>
+
+    <div class="poem-stanza">
+      <p class="poem-line rv">कहिल्यै प्रेम नचाहिने भन्ने म लाटो,</p>
+      <p class="poem-line rv">थाहै नपाई मायामा डुबेछु आशाको।</p>
+    </div>
+
+    <div class="poem-stanza">
+      <p class="poem-line rv">सामान्य बोलिचालीबाट भएको कुराकानी,</p>
+      <p class="poem-line rv">थाहै नपाई धड्कन बन्न पुगिछिन् उनी मेरो सासको।</p>
+    </div>
+
+    <div class="poem-stanza">
+      <p class="poem-line rv">संसारमा तिम्रो लागि ज्यान दिन्छु भन्ने थुप्रै पाउन सक्छौ,</p>
+      <p class="poem-line rv">तर तिनलाई छाडी तिम्रा ती कोमल पाउ चुम्ने कम नै पाउँछौ, माया।</p>
+    </div>
+    <div class="poem-stanza">
+      <p class="poem-line rv">दुई किनार भए पनि एउटै नदीका तरङ्ग हौँ हामी,</p>
+      <p class="poem-line rv">दूरीले छुट्याए पनि एउटै हाँगाका दुई फूल हौँ हामी।</p>
+    </div>
+    </div>
+      <p class="poem-line rv">म शब्दहरू लेखिरहूँ, तिमी धुन बनेर आउनू,</p>
+      <p class="poem-line rv">म कहिलेकाहीँ मौन हुँदा पनि मेरो मन पढ्न जान्नू।।</p>
+    </div>
+    <div class="poem-stanza">
+      <p class="poem-line rv">विवाहको दिन ठूलो महल चाहिँदैन मलाई,</p>
+      <p class="poem-line rv">तिम्रो हात समाएर घर फर्किने बाटो चाहिन्छ मलाई।</p>
+      <p class="poem-line rv">न ठूलो वाचा चाहिन्छ, न संसारलाई देखाउने जित,</p>
+      <p class="poem-line rv">तिमी मेरो छेउमा हुँदा पूर्ण लाग्छ जीवनको गीत।</p>
+    </div>
+    <div class="poem-stanza">
+      <p class="poem-line rv">तिमी मुस्कुराइरहनू, बाँकी समयसँग म लडौँला,</p>
+      <p class="poem-line rv">तिमी सपना देखिरहनू, ती सपनासँगै म अघि बढौँला।</p>
+      <p class="poem-line rv">मलाई तिम्रो हात समातेर बुढेसकालसम्म पुग्नु छ,</p>
+      <p class="poem-line rv">यो जीवनका हरेक ऋतु तिमीसँगै अनुभव गर्नु छ माया।</p>
+    </div>
+
+    <p class="poem-sign rv">— तिम्रो प्यारो, प्रलु ❤️</p>
+  </div>
+</section>
+
+
+<!-- ===== SECTION 10: HER DREAM ===== -->
+<section id="dream" class="sec dawn">
+  <svg class="pulse" viewBox="0 0 300 60" aria-hidden="true">
+    <path d="M0 30 H90 L105 8 L125 52 L140 30 H300" />
+  </svg>
+
+  <h2>Your dream</h2>
+
+  <div class="prose">
+    <p class="rv">
+      I know your dream mutu,it's not just about becoming a doctor, Sanu.
+      It's also about becoming a successful daughter who wishes
+      to stand like a son and fulfil her parents' dreams.
+      I genuinely hope you will achieve everything you've ever dreamed
+      of and make your parents proud.
+    </p>
+
+    <p class="rv">
+      And listen, I am not against your dreams, nor will I ever
+      stand in the way of them. I know what you wish to achieve,
+      and instead of holding you back, I want to support you
+      through every single step.
+    </p>
+
+    <p class="rv">
+      I want to see you grow, succeed and become the person
+      you've always wanted to be.
+    </p>
+
+    <p class="rv">
+      I know your dreams, Sanu, and I don't want you to give up
+      even a single one of them because of any issues. Be patient,
+      focus on your goals, and chase everything your heart wishes for.
+    </p>
+
+    <p class="rv">
+      Even if it will take a decade, I'll be patiently waiting for u.
+      I'll be behind u in ur every steps, cheering for you and supporting you
+     to do anything u wish to do mayaa🥹❤️. 
+    </p>
+  </div>
+
+  <ul class="chips">
+    <li class="rv">Confidence</li>
+    <li class="rv">Knowledge</li>
+    <li class="rv">Hard work</li>
+    <li class="rv">Dedication</li>
+    <li class="rv">Belief</li>
+  </ul>
+
+  <p class="doctor rv">Dr. Musoo 😽</p>
+
+<!-- ===== SECTION 11: MUSIC ===== -->
+<section id="music" class="sec wine">
+  <h2>A small gift for me ❤️</h2>
+
+  <div class="player" id="player">
+
+    <!-- Your actual music file -->
+    <audio id="bgMusic" src="music/our-song.mp3" preload="metadata"></audio>
+
+    <div class="viz" id="viz"></div>
+
+    <p class="song-title">
+      Whenever I open this site, I'll listen to this beautiful voice - 😜
+    </p>
+
+    <input type="range" id="progress" min="0" max="100"
+      value="0" aria-label="Song progress">
+
+    <div class="time">
+      <span id="t-now">0:00</span>
+      <span id="t-total">0:00</span>
+    </div>
+
+    <div class="controls">
+      <button id="play-btn" class="btn">Play our song ❤️</button>
+      <button id="mute-btn" class="btn ghost" aria-label="Mute">Mute</button>
+    </div>
+
+    <p id="music-note" class="note"></p>
+  </div>
+
+  <p class="closing">Happy birthday, Xoroo ❤️❤️</p>
+</section>
+
+
+</main>
+
+<!-- Full-screen photo viewer -->
+<div id="lightbox" class="lightbox hidden">
+  <button id="lb-close" aria-label="Close">✕</button>
+  <img id="lb-img" alt="">
+  <p id="lb-cap"></p>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
